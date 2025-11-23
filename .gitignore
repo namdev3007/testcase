@@ -1,0 +1,31 @@
+# Ignore Visual Studio temporary files, build results, and user-specific files
+bin/
+obj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.vs/
+# Ignore build output
+*.exe
+*.dll
+*.pdb
+*.cache
+*.log
+# Ignore other files
+*.dbmdl
+*.bak
+*.backup
+*.tmp
+*.temp
+# Ignore Resharper files
+_ReSharper*/
+*.DotSettings.user
+# Ignore NuGet packages
+*.nupkg
+# Ignore test results
+TestResult*/
+# Ignore publish folder
+publish/
+# Ignore node_modules (if any)
+node_modules/
